@@ -1,0 +1,127 @@
+/* Lullock — page chrome. Quiet, low-contrast, and out of the way: the canvas
+   is the game, the text only whispers. */
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #0d1226;
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #d8dceb;
+}
+
+#sky {
+  position: fixed;
+  inset: 0;
+  display: block;
+  touch-action: none;
+  cursor: grab;
+}
+
+#sky:active { cursor: grabbing; }
+
+#masthead {
+  position: fixed;
+  top: 5.5%;
+  left: 0;
+  right: 0;
+  text-align: center;
+  pointer-events: none;
+}
+
+#masthead h1 {
+  margin: 0;
+  font-weight: 300;
+  font-size: clamp(28px, 4.5vw, 44px);
+  letter-spacing: 0.28em;
+  text-indent: 0.28em;
+  color: #e8ecf7;
+}
+
+#tagline {
+  margin: 6px 0 0;
+  font-size: clamp(13px, 1.6vw, 16px);
+  font-style: italic;
+  color: #9aa3bd;
+}
+
+#hint {
+  position: fixed;
+  bottom: 9%;
+  left: 0;
+  right: 0;
+  text-align: center;
+  margin: 0;
+  font-size: 14px;
+  font-style: italic;
+  color: #9aa3bd;
+  pointer-events: none;
+  transition: opacity 2s ease;
+}
+
+#rest-dots {
+  position: fixed;
+  bottom: 4.5%;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  pointer-events: none;
+}
+
+#rest-dots .dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: 1px solid #5d6a8c;
+  background: transparent;
+  transition: background 2s ease, border-color 2s ease;
+}
+
+#rest-dots .dot.lit {
+  background: #ffd9a0;
+  border-color: #ffd9a0;
+}
+
+#sound-toggle {
+  position: fixed;
+  top: 16px;
+  right: 18px;
+  background: transparent;
+  border: 1px solid #3a4568;
+  border-radius: 999px;
+  color: #9aa3bd;
+  font-family: Georgia, serif;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+#sound-toggle:hover { color: #d8dceb; border-color: #5d6a8c; }
+
+#again {
+  position: fixed;
+  bottom: 12%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: transparent;
+  border: 1px solid #5d6a8c;
+  border-radius: 999px;
+  color: #d8dceb;
+  font-family: Georgia, serif;
+  font-size: 14px;
+  font-style: italic;
+  letter-spacing: 0.06em;
+  padding: 9px 22px;
+  cursor: pointer;
+}
+
+#again:hover { border-color: #ffd9a0; color: #ffd9a0; }

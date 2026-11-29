@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — a bedtime puzzle that dims you to sleep</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="sky" aria-label="Lullock puzzle: a slowly turning ring under a sleepy moon"></canvas>
+
+  <header id="masthead">
+    <h1>Lullock</h1>
+    <p id="tagline">a slow puzzle for switching off</p>
+  </header>
+
+  <p id="hint">drag the ring, or use &larr; &rarr; &mdash; slowly</p>
+
+  <div id="rest-dots" aria-label="motes at rest"></div>
+
+  <button id="sound-toggle" type="button" aria-pressed="true">sound&nbsp;on</button>
+  <button id="again" type="button" hidden>begin again</button>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
